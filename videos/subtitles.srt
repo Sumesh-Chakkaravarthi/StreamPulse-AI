@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:25,202
+Welcome to StreamPulse AI, an enterprise-grade industrial IoT telemetry, physics-informed anomaly detection, and autonomous diagnostic platform. In high-reliability water instrumentation and electrochemical fluidic skids,
+probes suffer from silent, multi-hour degradation like electrode biofouling and ceramic junction poisoning. StreamPulse AI bridges raw physical sensors with automated, audit-grade AI diagnostics.
+
+2
+00:00:25,202 --> 00:00:48,330
+The platform is built on a distributed four-tier architecture. High-frequency sensor streams pass through edge gateway agents with local SQLite store-and-forward buffers. Data streams asynchronously
+through a Redpanda Kafka broker into a high-throughput FastAPI gateway, where physics guardrails, isolation forests, and digital twins process telemetry concurrently with sub-15 millisecond latency.
+
+3
+00:00:48,330 --> 00:01:10,298
+In the Operations Command Center, operators monitor fleet-wide health across synchronized sensor stations. Each station runs an asynchronous Digital Twin that tracks thermal shocks, chemical
+cycles, and wear kinetics, forecasting a forty-five day degradation trajectory and estimating Remaining Useful Life in days to trigger preventative maintenance before calibration thresholds are breached.
+
+4
+00:01:10,298 --> 00:01:32,289
+Rather than treating sensor streams as abstract numbers, StreamPulse AI enforces fundamental laws of physics. The physics-informed guardrail verifies dynamic Nernstian slope limits
+between 54 and 62 millivolts per pH unit, while monitoring Cottrell voltammetric current kinetics to detect sub-microamp biofilm passivation before catastrophic signal flatlines occur.
+
+5
+00:01:32,289 --> 00:01:52,880
+To test system resilience, the interactive hardware sandbox allows operators and engineers to inject real-world probe degradation modes into the live fluidic stream. By selecting failure
+modes such as electrode scaling or reference drift and adjusting intensity, users can watch the entire detection and diagnostic pipeline react in sub-300 millisecond real time.
+
+6
+00:01:52,880 --> 00:02:16,479
+When an anomaly trips, the Autonomous AI Diagnostic Agent takes over. Operating with an embedded vector store of ASTM D1293 and EPA
+180.1 standard operating procedures, it streams a multi-step Chain-of-Thought investigation, calculates TreeSHAP feature attribution weights, and outputs step-by-step remediation protocols for sustaining engineers.
+
+7
+00:02:16,479 --> 00:02:40,119
+Field networks are inherently unreliable. StreamPulse AI provides zero-data-loss store-and-forward edge buffering, verified under simulated network partitions. Under rigorous Locust stress testing simulating one
+hundred concurrent skids, the platform achieved a sustained ingestion throughput of 5,240 packets per second with a 99th percentile latency of just 14.2 milliseconds.
+
+8
+00:02:40,119 --> 00:02:59,780
+StreamPulse AI is complete with full OpenAPI 3.1 contracts, native Prometheus observability, and comprehensive ISO 17025
+traceability. Explore the full architecture specification and performance benchmarks on GitHub at github.com/Sumesh-Chakkaravarthi/StreamPulse-AI. Thank you for watching.

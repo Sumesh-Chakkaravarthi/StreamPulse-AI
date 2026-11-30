@@ -2,6 +2,7 @@
 ### Enterprise Industrial IoT Telemetry, Physics-Informed Anomaly Engine & Autonomous Agent Diagnostics
 
 [![CI/CD Specification Validation](https://github.com/Sumesh-Chakkaravarthi/StreamPulse-AI/actions/workflows/verify-spec.yml/badge.svg)](https://github.com/Sumesh-Chakkaravarthi/StreamPulse-AI/actions)
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-Full%20HD%201080p-blueviolet)](videos/StreamPulse_AI_Demo_2Min.mp4)
 ![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688?logo=fastapi&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-Isolation%20Forest-F7931E?logo=scikitlearn&logoColor=white)
@@ -11,6 +12,26 @@
 ![Prometheus](https://img.shields.io/badge/Observability-Prometheus%20%26%20OTel-E6522C?logo=prometheus&logoColor=white)
 ![Redpanda](https://img.shields.io/badge/Streaming-Redpanda%20Kafka-orange)
 ![ISO Compliance](https://img.shields.io/badge/Metrology-ISO%2017025%20%2F%209001-green)
+
+---
+
+## 🎥 Full HD Architecture & Technical Demo Video
+
+> **Watch the Complete 2-Minute Full HD Deep-Dive Walkthrough:**  
+> 🎬 **[▶ Play Master Video (1080p Full HD)](videos/StreamPulse_AI_Demo_2Min.mp4)** &nbsp;|&nbsp; 📄 **[Read Word-for-Word Voiceover Script & Storyboard](DEMO_VIDEO_SCRIPT.md)** &nbsp;|&nbsp; 💬 **[Subtitles (.SRT)](videos/subtitles.srt)**
+
+https://github.com/user-attachments/assets/demo-video-anchor (Or download/play `videos/StreamPulse_AI_Demo_2Min.mp4`)
+
+| Timestamp | Video Chapter | Engineering Focus |
+| :---: | :--- | :--- |
+| `00:00 - 00:25` | **Problem Space & Silent Probe Drift** | Electrochemical junction fouling, reference drift, ISO 17025 compliance |
+| `00:25 - 00:48` | **4-Tier Distributed System Blueprint** | Edge SQLite buffer, Redpanda Kafka broker, FastAPI core, TimescaleDB |
+| `00:48 - 01:10` | **Fleet Digital Twins & Prognostics** | 45-day degradation curves, Remaining Useful Life (RUL) estimation |
+| `01:10 - 01:32` | **Physics-Informed (PINN) Guardrails** | Thermodynamic Nernstian slope (54–62 mV/pH), Cottrell current decay |
+| `01:32 - 01:52` | **Hardware Fault Injection Sandbox** | Live failure mode injection (electrode scaling, reference drift) |
+| `01:52 - 02:16` | **Autonomous AI Agent & TreeSHAP** | Chain-of-Thought reasoning, TreeSHAP feature attributions, ASTM SOPs |
+| `02:16 - 02:40` | **Edge Buffer & 5,240 pkts/s Benchmark** | Network partition resilience, Locust stress test, sub-15ms p99 latency |
+| `02:40 - 02:59` | **OpenAPI 3.1 & Production Contracts** | REST contract schemas, Prometheus metrics, CI validation pipeline |
 
 ---
 

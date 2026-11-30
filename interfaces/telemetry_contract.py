@@ -23,9 +23,7 @@ class TelemetryPacket(BaseModel):
     All fields enforce physical boundaries and ISO 17025 metrological constraints.
     """
 
-    node_id: str = Field(
-        ..., description="Unique industrial station identifier (e.g., NODE-WA-01)"
-    )
+    node_id: str = Field(..., description="Unique industrial station identifier (e.g., NODE-WA-01)")
     timestamp: datetime = Field(
         default_factory=datetime.utcnow,
         description="UTC acquisition timestamp (ISO 8601)",

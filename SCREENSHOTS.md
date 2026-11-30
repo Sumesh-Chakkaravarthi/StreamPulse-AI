@@ -6,6 +6,14 @@ All screenshots are captured at **3200 × 2100 Retina 4K** resolution without cu
 
 ---
 
+## 🎥 Full HD Architecture & Technical Demo Video
+
+> 🎬 **[▶ Play Master Video (1080p Full HD)](videos/StreamPulse_AI_Demo_2Min.mp4)** &nbsp;|&nbsp; 📄 **[Read Word-for-Word Voiceover Script & Storyboard](DEMO_VIDEO_SCRIPT.md)** &nbsp;|&nbsp; 💬 **[Subtitles (.SRT)](videos/subtitles.srt)**
+
+An end-to-end 2-minute Full HD narrated video showcasing the entire platform: 4-tier distributed system topology, edge SQLite buffering, PINN thermodynamic guardrails, 45-day fleet digital twins, hardware failure sandbox, autonomous AI agent CoT diagnostics, and the 5,240 pkts/s Locust benchmark.
+
+---
+
 ## 🏛️ System Architecture & Engineering Proofs
 
 ### 1. Distributed System Architecture Blueprint

@@ -20,9 +20,7 @@ class DigitalTwinState(BaseModel):
         ge=0,
         description="Estimated days until recalibration/replacement threshold",
     )
-    operating_hours: float = Field(
-        ..., ge=0.0, description="Total continuous in-service runtime hours"
-    )
+    operating_hours: float = Field(..., ge=0.0, description="Total continuous in-service runtime hours")
     stress_cycles: int = Field(
         ...,
         ge=0,
@@ -31,9 +29,7 @@ class DigitalTwinState(BaseModel):
     last_calibrated_at: datetime = Field(
         ..., description="Timestamp of most recent two-point NIST calibration"
     )
-    next_service_due: datetime = Field(
-        ..., description="Projected maintenance deadline"
-    )
+    next_service_due: datetime = Field(..., description="Projected maintenance deadline")
 
 
 class ForecastPoint(BaseModel):
@@ -41,18 +37,10 @@ class ForecastPoint(BaseModel):
 
     day: int = Field(..., ge=1, le=90, description="Forecast day index")
     date_str: str = Field(..., description="Projected calendar date (YYYY-MM-DD)")
-    projected_health: float = Field(
-        ..., ge=0.0, le=100.0, description="Projected health score percentage"
-    )
-    confidence_upper: float = Field(
-        ..., ge=0.0, le=100.0, description="Upper bound 95% confidence interval"
-    )
-    confidence_lower: float = Field(
-        ..., ge=0.0, le=100.0, description="Lower bound 95% confidence interval"
-    )
-    status: str = Field(
-        ..., description="Regulatory status (NOMINAL, SERVICE_RECOMMENDED, CRITICAL)"
-    )
+    projected_health: float = Field(..., ge=0.0, le=100.0, description="Projected health score percentage")
+    confidence_upper: float = Field(..., ge=0.0, le=100.0, description="Upper bound 95% confidence interval")
+    confidence_lower: float = Field(..., ge=0.0, le=100.0, description="Lower bound 95% confidence interval")
+    status: str = Field(..., description="Regulatory status (NOMINAL, SERVICE_RECOMMENDED, CRITICAL)")
 
 
 class DigitalTwinForecastResponse(BaseModel):
@@ -63,6 +51,4 @@ class DigitalTwinForecastResponse(BaseModel):
         default_factory=datetime.utcnow, description="Forecast calculation timestamp"
     )
     state: DigitalTwinState = Field(..., description="Current operational state")
-    forecast_points: list[ForecastPoint] = Field(
-        ..., description="Daily trajectory degradation curve"
-    )
+    forecast_points: list[ForecastPoint] = Field(..., description="Daily trajectory degradation curve")
